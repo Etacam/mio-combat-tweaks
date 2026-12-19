@@ -10,4 +10,3 @@ No guarantees on if or when I will be able to do any of these.
 * Change the thing where if you hold up while sailing you go right
 * Make it so you can downdash while holding left or right (if down was your most recent input and down is still being held and you click jump, downdash)
 * Make black widow apply on top of bop
-* Allow Firefly specifically to be able to cancel Wildcat with that setting on
